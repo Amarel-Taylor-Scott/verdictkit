@@ -1,0 +1,27 @@
+verdictkit
+==========
+
+verdictkit is a *composed* system: it orchestrates three standalone primitives
+into one defensible-verdict pipeline. Those primitives are MIT-licensed and are
+maintained as their own repositories; for zero-install reproducibility a pinned
+copy of each is vendored under `verdictkit/_vendor/`. At import time verdictkit
+prefers an installed copy (if you `pip install` them) and otherwise uses the
+vendored copy.
+
+Composed primitives (canonical sources):
+
+  - backcheck     — trust-but-verify overrides via held-out backtesting
+                    https://github.com/Amarel-Taylor-Scott/backcheck
+  - evidencegate  — anytime-valid e-processes, noninferiority, online FDR, audit ledger
+                    https://github.com/Amarel-Taylor-Scott/evidencegate
+  - matchedfork   — reproducible causal testing via matched siblings
+                    https://github.com/Amarel-Taylor-Scott/matchedfork
+
+All three, and verdictkit itself, are Copyright (c) 2026 Amarel Taylor Scott,
+released under the MIT License.
+
+verdictkit's own contribution is the composition: the unified Verdict type, the
+experiment adjudication pipeline (causal isolation -> anytime-valid significance
+-> protected-metric noninferiority), the predictor-override path, the
+portfolio-level FDR + double-spend gate, and the honest naive-vs-matched
+demonstrations.

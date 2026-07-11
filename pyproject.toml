@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verdictkit"
+version = "0.1.0"
+description = "Turn an experiment into a defensible ACCEPT/REJECT/INCONCLUSIVE verdict. A composed honest-eval harness: matched-sibling causal isolation + anytime-valid (peek-safe) significance + protected-metric noninferiority + portfolio FDR & no-double-spending. The naive comparison is fooled by a seed confound; verdictkit is not. Pure stdlib, deterministic."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["ab-testing", "causal", "anytime-valid", "e-values", "noninferiority",
+            "false-discovery-rate", "experiment", "evaluation", "honest-eval", "verdict"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []                       # pure stdlib; composed primitives are vendored
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+verdictkit = "verdictkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["verdictkit*"]
