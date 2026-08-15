@@ -1,0 +1,205 @@
+[
+ {
+  "expect": {
+   "discoveries": [
+    "real-0",
+    "real-1",
+    "real-2",
+    "real-3"
+   ],
+   "n_tested": 10,
+   "results": [
+    {
+     "claim": "real-0",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-1",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-2",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-3",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "null-0",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.35
+    },
+    {
+     "claim": "null-1",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.39999999999999997
+    },
+    {
+     "claim": "null-2",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.44999999999999996
+    },
+    {
+     "claim": "null-3",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.5
+    },
+    {
+     "claim": "null-4",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.55
+    },
+    {
+     "claim": "null-5",
+     "decision": "INCONCLUSIVE",
+     "double_spent": false,
+     "fdr_discovery": false,
+     "p_anytime": 0.6
+    }
+   ]
+  },
+  "inputs": {
+   "experiments": [
+    {
+     "claim": "real-0",
+     "decision": "ACCEPT",
+     "evidence_id": "probe::real-0",
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-1",
+     "decision": "ACCEPT",
+     "evidence_id": "probe::real-1",
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-2",
+     "decision": "ACCEPT",
+     "evidence_id": "probe::real-2",
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "real-3",
+     "decision": "ACCEPT",
+     "evidence_id": "probe::real-3",
+     "p_anytime": 1e-05
+    },
+    {
+     "claim": "null-0",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-0",
+     "p_anytime": 0.35
+    },
+    {
+     "claim": "null-1",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-1",
+     "p_anytime": 0.39999999999999997
+    },
+    {
+     "claim": "null-2",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-2",
+     "p_anytime": 0.44999999999999996
+    },
+    {
+     "claim": "null-3",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-3",
+     "p_anytime": 0.5
+    },
+    {
+     "claim": "null-4",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-4",
+     "p_anytime": 0.55
+    },
+    {
+     "claim": "null-5",
+     "decision": "INCONCLUSIVE",
+     "evidence_id": "probe::null-5",
+     "p_anytime": 0.6
+    }
+   ]
+  },
+  "parameters": {}
+ },
+ {
+  "expect": {
+   "discoveries": [
+    "first",
+    "third"
+   ],
+   "n_tested": 2,
+   "results": [
+    {
+     "claim": "first",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 0.0001
+    },
+    {
+     "claim": "second",
+     "decision": "ACCEPT",
+     "double_spent": true,
+     "fdr_discovery": null,
+     "p_anytime": 0.0001
+    },
+    {
+     "claim": "third",
+     "decision": "ACCEPT",
+     "double_spent": false,
+     "fdr_discovery": true,
+     "p_anytime": 0.0002
+    }
+   ]
+  },
+  "inputs": {
+   "experiments": [
+    {
+     "claim": "first",
+     "decision": "ACCEPT",
+     "evidence_id": "receipt-1",
+     "p_anytime": 0.0001
+    },
+    {
+     "claim": "second",
+     "decision": "ACCEPT",
+     "evidence_id": "receipt-1",
+     "p_anytime": 0.0001
+    },
+    {
+     "claim": "third",
+     "decision": "ACCEPT",
+     "evidence_id": "receipt-3",
+     "p_anytime": 0.0002
+    }
+   ]
+  },
+  "parameters": {}
+ }
+]
