@@ -1,0 +1,38 @@
+# verdictkit
+
+> Turn an experiment into a defensible ACCEPT/REJECT/INCONCLUSIVE verdict. Composes matchedfork+evidencegate+backcheck: matched-sibling causal isolation + anytime-valid significance + protected-metric noninferiority + portfolio FDR. The naive comparison is fooled by a seed confound; verdictkit isn't.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [The headline: the naive comparison gets fooled, verdictkit doesn't](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#the-headline-the-naive-comparison-gets-fooled-verdictkit-doesnt): verdictkit demo builds a scenario where the truth is no effect, but a seed-correlated baseline confounds the arms.
+- [What the honest study shows](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#what-the-honest-study-shows): verdictkit demo, every scenario is built from a known ground truth, so each control is checkable:
+- [The verdict logic](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#the-verdict-logic): A protected-metric regression or a significant move in the wrong direction both veto, even if the other signal is favourable:
+- [Portfolio: one verdict is "defensible in isolation"; a portfolio adds multiplicity control](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#portfolio-one-verdict-is-defensible-in-isolation-a-portfolio-adds-multiplicity-control): LORD++ controls the false-discovery rate over the whole (open-ended) stream, and the audit ledger refuses to let one evidence receipt back two claims, so "we ran 200 experiments
+- [Install](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#install): The three composed primitives are vendored under verdictkit/_vendor/ so a fresh clone runs with zero external installs.
+- [Limitations](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/README.md#limitations): run(seed, cfg) must be reproducible from the seed, that's what makes the siblings matched.
+
+## Parts
+
+- [verdictkit/__init__.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/__init__.py): verdictkit, turn an experiment into a defensible verdict. File verdictkit/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/cli.py): verdictkit command-line interface. File verdictkit/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/core.py): verdictkit, turn an experiment into a defensible verdict. File verdictkit/core.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/ung_nodes.py): UNG node adapters for verdictkit: verdicts from pre-computed per-seed metric arrays. File verdictkit/ung_nodes.py.
+- [validate.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/validate.py): Honest validation of the composed verdict pipeline. File verdictkit/validate.py.
+- [verdictkit/_vendor/__init__.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/_vendor/__init__.py): Pinned vendored copies of the primitives verdictkit composes. File verdictkit/_vendor/__init__.py.
+- [verdictkit/_vendor/backcheck/__init__.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/_vendor/backcheck/__init__.py): backcheck, trust-but-verify overrides via held-out backtesting. File verdictkit/_vendor/backcheck/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/verdictkit/_vendor/backcheck/cli.py): backcheck command-line interface. File verdictkit/_vendor/backcheck/cli.py.
+
+## Related
+
+- [matchedfork](https://github.com/Amarel-Taylor-Scott/matchedfork)
+- [evidencegate](https://github.com/Amarel-Taylor-Scott/evidencegate)
+- [backcheck](https://github.com/Amarel-Taylor-Scott/backcheck)
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/verdictkit/blob/main/graph/connections.jsonl): what belongs to what
